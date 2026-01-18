@@ -99,7 +99,11 @@ Docker Compose:
 ### ▶️ Run the Entire App with ONE Command
 
 From the project root:
-
+First thing First: change this "192.168.1.6" with your IPv4 see below commands to find it
+```bash
+ipconfig //windows
+ip a //linux
+```
 ```bash
 docker compose up
 ```
@@ -160,10 +164,10 @@ You must replace `localhost` with the **host machine’s LAN IP address**.
 Example:
 
 ```js
-fetch("http://192.168.1.6:5050/record")
+fetch("http://your_public_ipv4:5050/record")
 ```
 
-📌 Update this in **two frontend files e.g Record.jsx RecordList.jsx** where API calls are made. but wait I have already done it for you! so go to next step:
+📌 Update this in **two frontend files e.g Record.jsx RecordList.jsx** where API calls are made. 
 
 ---
 
@@ -172,7 +176,7 @@ fetch("http://192.168.1.6:5050/record")
 On another laptop connected to the **same Wi-Fi (LAN)**:
 
 ```text
-http://192.168.1.6:5173
+http://your_public_ipv4:5173
 ```
 
 ---
