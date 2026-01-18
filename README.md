@@ -85,7 +85,7 @@ docker run --name=backend --network=mern-demo -d -p 5050:5050 mern-backend
 
 ---
 
-## 🔹 Option 2: Docker Compose (Recommended ✅)
+## 🔹 Option 2: Docker Compose (Recommended)
 
 This project already includes a **`docker-compose.yaml`** file in the root directory.
 
