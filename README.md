@@ -45,8 +45,8 @@ docker compose version
 Clone this project from GitHub:
 
 ```bash
-git clone https://github.com/daniyal5293/MERN-docker-compose-3Tier.git
-cd MERN-docker-compose-3Tier
+git clone https://github.com/daniyal5293/Containerize_MERN_APP_Docker_compose.git
+cd Containerize_MERN_APP_Docker_compose
 ```
 
 ---
